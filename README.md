@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi there, I'm Megan-Adams-512 🎮
 
-<!--
-**Megan-Adams-512/Megan-Adams-512** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI engineer. Code. Coffee. Repeat.
 
-Here are some ideas to get you started:
+> Data analyst — C# — running & jazz 🍃 📝
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### A few things about me
+
+- 📍 Based in Eindhoven Netherlands
+- 🎯 Interested in Python and Linux
+- 🌱 Learning Turkish and Spanish
+- 🔭 Currently building a weekend experiment
+
+### Tech I use
+
+`C++ & Python` · `Julia` · `C++` · `Lua` · `Kotlin & Android` · `Python & FastAPI`
+
+### Off-screen
+
+Loves sci-fi movies and vinyl records. Collecting hobbies faster than time.
